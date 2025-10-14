@@ -44,7 +44,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ projectDetails }) => {
 
       {projectDetails.description}
 
-      <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-4 mt-1">
         <div className="flex items-center justify-between">
           <button
             onClick={() => setIsExpanded(!isExpanded)}

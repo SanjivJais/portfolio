@@ -46,8 +46,8 @@ export const DATA = {
         "React",
         "JavaScript",
         "TailwindCSS",
-        "ASP.NET Core Web API",
         "Appwrite",
+        "ASP.NET Core Web API",
         "Git/GitHub",
         "Figma (for UI/UX)",
       ],
@@ -66,7 +66,7 @@ export const DATA = {
       ),
       tags: [
         "Critical Thinking",
-        "MVP Development",
+        "End-to-end Development",
         "Problem Solving",
         "Entreprenerial Mindset",
       ],
@@ -75,7 +75,8 @@ export const DATA = {
       title: "Business and Marketing",
       description: (
         <p>
-          Having spent over <span className="bold-text">3 years</span> in{" "}
+          Past experience: Having spent over{" "}
+          <span className="bold-text">3 years</span> in{" "}
           <span className="bold-text">SEO</span> and{" "}
           <span className="bold-text">Competition Analysis</span>, I’ve a strong
           command over organic marketing, business analysis, and market
@@ -133,6 +134,23 @@ export const DATA = {
 
   experience: [
     {
+      company: "",
+      badges: [],
+      href: null,
+      location: "Kathmandu",
+      title: "Freelancing (Web Development)",
+      logoUrl: "/company-logos/coding-image.jpg",
+      start: "March 2025",
+      end: "Present",
+      description: (
+        <p>
+          Have been building web apps for clients on freelance and contractual
+          basis. Conceptualization, design, development, and deployment —
+          I'm involved in building end-to-end projects.
+        </p>
+      ),
+    },
+    {
       company: "Moneybinds",
       href: "https://moneybinds.com",
       badges: [],
@@ -160,9 +178,10 @@ export const DATA = {
       end: "Oct 2023",
       description: (
         <p>
-          Built multiple WordPress websites, gained excellent SEO, organic
-          reach, and market research skills. Hit significant milestone of over
-          50k monthly visitors on a highly competitive niche Finance website.{" "}
+          Built multiple WordPress websites, gained SEO, organic marketing, and
+          market research skills. Hit significant milestone of over 50k monthly
+          visitors on a highly competitive <strong>finance</strong> niche
+          website.{" "}
         </p>
       ),
     },
@@ -363,63 +382,14 @@ export const DATA = {
 
   projects: [
     {
-      title: "Scrapal - Online Scrap Selling Platform",
-      description: (
-        <p className="text-white-100 text-[15px]">
-          A 3-person startup attempt to create a platform for selling scrap
-          online, connecting buyers and sellers directly. We showcased the
-          platform to a few stakeholders and received positive feedback.
-        </p>
-      ),
-      link: "https://scrapal.com",
-      active: true,
-      technologies: [
-        "nextjs",
-        "tanstack-query",
-        "typescript",
-        "tailwindcss",
-        "shadcnui",
-        "framer-motion",
-        "django",
-        "postgresql",
-        "vercel",
-      ],
-      image: "/project-thumbs/Project_thumb_scrapal.png",
-      video: "#",
-    },
-    {
-      title: "Sujhav - AI-powered Issues Crowdsourcing Platform",
-      description: (
-        <p className="text-white-100 text-[15px]">
-          Sujhav is a prototype of an AI-powered issues and suggestions
-          crowdsourcing platform which moderates content, uses semantic search
-          to find similar posts, and makes clusters/topics keeping those posts
-          together. Cluster's topic and summaries are automatically updated
-          based on the overall content of the cluster.
-        </p>
-      ),
-      link: "https://sujhav.vercel.app",
-      active: true,
-      technologies: [
-        "nextjs",
-        "tanstack-query",
-        "typescript",
-        "tailwindcss",
-        "shadcnui",
-        "dotnet-core-webapi",
-        "mongodb",
-        "vercel",
-        "docker",
-      ],
-      image: "/project-thumbs/Project_thumb_Sujhav.png",
-      video: "#",
-    },
-    {
       title: "Moneybinds Web App",
       description: (
         <p className="text-white-100 text-[15px]">
-          A simple yet powerful personal money management app desgined to reduce
-          complexity and make it easier to manage your money.
+          Used by <strong> real users</strong>, Moneybinds is a simple yet
+          powerful personal money management app desgined to reduce complexity
+          and make it easier to manage your money. <br />
+          <br />
+          <span className="font-bold">👉 Next major version Coming Soon!</span>
         </p>
       ),
       link: "https://moneybinds.com",
@@ -449,7 +419,58 @@ export const DATA = {
       image: "/project-thumbs/Esports_project_thumb.png",
       video: "#",
     },
-
+    {
+      title: "Scrapal - Online Scrap Selling Platform",
+      description: (
+        <p className="text-white-100 text-[15px]">
+          A 3-person startup attempt to create a platform for selling scrap
+          online, connecting buyers and sellers directly. We showcased the
+          platform to a few stakeholders and received positive feedback.
+        </p>
+      ),
+      link: "https://scrapal.com",
+      active: true,
+      technologies: [
+        "nextjs",
+        "tanstack-query",
+        "typescript",
+        "tailwindcss",
+        "shadcnui",
+        "framer-motion",
+        "django",
+        "postgresql",
+        "vercel",
+      ],
+      image: "/project-thumbs/Project_thumb_scrapal.png",
+      video: "#",
+    },
+    // {
+    //   title: "Sujhav - AI-powered Issues Crowdsourcing Platform",
+    //   description: (
+    //     <p className="text-white-100 text-[15px]">
+    //       Sujhav is a prototype of an AI-powered issues and suggestions
+    //       crowdsourcing platform which moderates content, uses semantic search
+    //       to find similar posts, and makes clusters/topics keeping those posts
+    //       together. Cluster's topic and summaries are automatically updated
+    //       based on the overall content of the cluster.
+    //     </p>
+    //   ),
+    //   link: "https://sujhav.vercel.app",
+    //   active: true,
+    //   technologies: [
+    //     "nextjs",
+    //     "tanstack-query",
+    //     "typescript",
+    //     "tailwindcss",
+    //     "shadcnui",
+    //     "dotnet-core-webapi",
+    //     "mongodb",
+    //     "vercel",
+    //     "docker",
+    //   ],
+    //   image: "/project-thumbs/Project_thumb_Sujhav.png",
+    //   video: "#",
+    // },
     {
       title: "My Portfolio Website",
       description: (
@@ -471,20 +492,20 @@ export const DATA = {
       image: "/project-thumbs/Portfolio_thumb.png",
       video: "#",
     },
-    {
-      title: "Pixel Circle Generator for Minecraft Players",
-      description: (
-        <p className="text-white-100 text-[15px]">
-          MCCircleGenerator.com is a web tool that generates pixel art circles
-          for Minecraft players. It has some unique and highly useful features
-          that competitors don't have.{" "}
-        </p>
-      ),
-      link: "https://mccirclegenerator.com",
-      active: true,
-      technologies: ["html", "css", "javascript"],
-      image: "/project-thumbs/Project_thumb_MCCG.png",
-      video: "#",
-    },
+    // {
+    //   title: "Pixel Circle Generator for Minecraft Players",
+    //   description: (
+    //     <p className="text-white-100 text-[15px]">
+    //       MCCircleGenerator.com is a web tool that generates pixel art circles
+    //       for Minecraft players. It has some unique and highly useful features
+    //       that competitors don't have.{" "}
+    //     </p>
+    //   ),
+    //   link: "https://mccirclegenerator.com",
+    //   active: true,
+    //   technologies: ["html", "css", "javascript"],
+    //   image: "/project-thumbs/Project_thumb_MCCG.png",
+    //   video: "#",
+    // },
   ],
 } as const;

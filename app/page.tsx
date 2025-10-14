@@ -17,8 +17,8 @@ export default function Home() {
         <Hero />
         <div className="flex flex-col lg:mx-[260px] md:mx-[200px] mx-14">
           <About />
-          <Skills />
           <Portfolio />
+          <Skills />
           <Experience />
           <Education />
           <WhyMeRevealCanvas />

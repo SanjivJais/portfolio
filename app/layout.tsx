@@ -18,7 +18,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title:
-    "Sanjiv Jaiswal - Entrepreneurial Software Engineer | Past SEO Practitioner",
+    "Sanjiv Jaiswal - Software Engineer | Entrepreneur",
   description:
     "I build products with a sharp eye for real impact. With a full-stack mindset and hands-on experience in React/Nextjs, .NET Core, and scalable databases, I craft modern, practical solutions. I enjoy making things AI-powered.",
   viewport: {

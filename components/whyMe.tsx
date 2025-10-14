@@ -36,7 +36,9 @@ export function WhyMeRevealCanvas() {
           <Card
             title={
               <p className="font-bold">
-                I Can Do What <span className="fancy_grad_text font-bold">AI Can&apos;t</span>.
+                I can do what{" "}
+                <span className="fancy_grad_text font-bold">AI Can&apos;t</span>{" "}
+                – connect dots that don&apos;t exist yet..
               </p>
             }
             icon={<RocketIcon />}

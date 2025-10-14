@@ -48,8 +48,8 @@ export const Contact = () => {
             <div className="flex flex-col gap-4 items-center mt-3">
                 <h3 className='fancy_grad_text md:text-xl text-lg'>OR, DM me on</h3>
                 <div className="flex items-center gap-8">
-                    <Link href={DATA.contact.social.LinkedIn.url} className='flex items-center gap-2 group text-white cursor-pointer'><span>LinkedIn</span><MdArrowOutward className='text-white-100 transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-all duration-150' /></Link>
-                    <Link href={DATA.contact.social.X.url} className='flex items-center gap-2 group text-white cursor-pointer'><span>X (Twitter)</span><MdArrowOutward className='text-white-100 transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-all duration-150' /></Link>
+                    <Link href={DATA.contact.social.LinkedIn.url} target='_blank' className='flex items-center gap-2 group text-white cursor-pointer'><span>LinkedIn</span><MdArrowOutward className='text-white-100 transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-all duration-150' /></Link>
+                    <Link href={DATA.contact.social.X.url} target='_blank' className='flex items-center gap-2 group text-white cursor-pointer'><span>X (Twitter)</span><MdArrowOutward className='text-white-100 transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-all duration-150' /></Link>
                 </div>
             </div>
 
